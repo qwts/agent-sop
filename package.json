@@ -12,6 +12,6 @@
     "test": "node --test scripts/init.test.mjs"
   },
   "devDependencies": {
-    "markdownlint-cli": "^0.50.0"
+    "markdownlint-cli": "^0.50.1"
   }
 }
